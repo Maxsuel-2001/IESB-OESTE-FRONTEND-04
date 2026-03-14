@@ -1,0 +1,158 @@
+/* GUIA DE ESTILOS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f8fafc;
+}
+
+/* HEADER - FLEXBOX */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 8%;
+    background-color: #1e293b;
+    color: white;
+}
+
+.logo h1 {
+    font-family: 'Titillium Web', sans-serif;
+}
+
+.logo span {
+    color: #2563eb;
+}
+
+.cart-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #334155;
+    padding: 5px 15px;
+    border-radius: 25px;
+}
+
+.cart-counter {
+    background: #f59e0b;
+    color: #000;
+    font-weight: bold;
+    padding: 2px 8px;
+    border-radius: 50%;
+}
+
+/* HERO SECTION - FLEXBOX */
+.hero {
+    height: 350px;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.hero h2 {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 2.8rem;
+    text-align: center;
+}
+
+/* VITRINE DE PRODUTOS - FLEXBOX */
+.container {
+    padding: 60px 8%;
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+/* CARD DE PRODUTO - FLEXBOX COLUMN */
+.product-card {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    width: 300px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: scale(1.03);
+}
+
+.product-img {
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.product-img img {
+    max-height: 100%;
+    width: 100%;
+    object-fit: cover; /* Garante que a imagem preencha o espaço sem distorcer */
+    border-radius: 8px;
+}
+
+.product-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.current-price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+.btn-add {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: auto;
+}
+
+/* RODAPÉ - FLEXBOX */
+.main-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 8%;
+    background: #1e293b;
+    color: white;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+.social-links a {
+    color: #f59e0b;
+    text-decoration: none;
+}
